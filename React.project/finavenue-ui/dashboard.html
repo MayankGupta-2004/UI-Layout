@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Finavenue – All Distributor</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="dash-body">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-circle">
+                <span class="brand-letter">F</span>
+            </div>
+            <span class="brand-name">Finavenue</span>
+        </div>
+
+        <nav class="sidebar-nav">
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Dashboard</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Investors</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Distributors</span>
+            </button>
+            <button class="nav-item nav-item-active">
+                <span class="nav-dot"></span>
+                <span>All Distributor</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Associated Investors</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Performance Overview</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Agreement Status &amp; Docs</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Documents &amp; Compliance</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Funds</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Invested Companies</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Investment Records</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Workflow &amp; Automation</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Notifications</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Document Repository</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Compliance Calendar</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Reports</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Knowledge Base / CMS</span>
+            </button>
+            <button class="nav-item">
+                <span class="nav-dot"></span>
+                <span>Settings &amp; Permissions</span>
+            </button>
+        </nav>
+
+        <div class="sidebar-footer">
+            © 2025 Finavenue
+        </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="dash-main">
+        <!-- Top bar -->
+        <header class="dash-topbar">
+            <div class="topbar-left">
+                <button class="icon-button">
+                    ☰
+                </button>
+                <div class="search-bar">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search" />
+                </div>
+            </div>
+
+            <div class="topbar-right">
+                <span class="admin-label">Admin ▾</span>
+                <button class="btn-outline">Log out</button>
+            </div>
+        </header>
+
+        <!-- Breadcrumbs -->
+        <section class="breadcrumbs">
+            <span>Distributor</span>
+            <span>›</span>
+            <span>All Distributor</span>
+        </section>
+
+        <!-- Header row -->
+        <section class="page-header">
+            <div>
+                <h1>All Distributor</h1>
+            </div>
+
+            <div class="page-header-actions">
+                <button class="btn-outline small">Export ⭳</button>
+                <button class="btn-outline small">Print 🖨</button>
+                <button class="btn-primary small">+ Add New Distributor</button>
+            </div>
+        </section>
+
+        <!-- Filters & search -->
+        <section class="filters-row">
+            <div class="wide-search">
+                <span class="search-icon">🔍</span>
+                <input type="text" placeholder="Search by name / email" />
+            </div>
+
+            <div class="filters-right">
+                <select>
+                    <option>Status</option>
+                    <option>Active</option>
+                    <option>Pending</option>
+                    <option>Suspended</option>
+                </select>
+                <select>
+                    <option>Area</option>
+                    <option>Mumbai</option>
+                    <option>Delhi</option>
+                </select>
+                <select>
+                    <option>Agreement Expiry Range</option>
+                </select>
+                <select>
+                    <option>10</option>
+                    <option>25</option>
+                    <option>50</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- Table -->
+        <section class="table-card">
+            <table class="dist-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Distributor Name</th>
+                        <th>Area</th>
+                        <th>Onboarded Date</th>
+                        <th>Investors (count)</th>
+                        <th>Amount (₹)</th>
+                        <th>Fees %</th>
+                        <th>Agreement Expiry</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- 10 rows -->
+                    <!-- Row 1 -->
+                    <tr>
+                        <td>01</td>
+                        <td>India FinCorp</td>
+                        <td>Mumbai</td>
+                        <td>12 Mar 2023</td>
+                        <td>14</td>
+                        <td>₹18,45,000</td>
+                        <td>1.25%</td>
+                        <td>10 Jan 2026</td>
+                        <td><span class="status-pill active">Active</span></td>
+                        <td>
+                            <div class="action-buttons">
+                                <button class="btn-chip">Manage</button>
+                                <button class="btn-chip">View</button>
+                                <button class="btn-chip">Edit</button>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- You can duplicate & tweak rows 2–10 -->
+                    <tr>
+                        <td>02</td>
+                        <td>India FinCorp</td>
+                        <td>Mumbai</td>
+                        <td>12 Mar 2023</td>
+                        <td>14</td>
+                        <td>₹18,45,000</td>
+                        <td>1.25%</td>
+                        <td>10 Jan 2026</td>
+                        <td><span class="status-pill active">Active</span></td>
+                        <td>
+                            <div class="action-buttons">
+                                <button class="btn-chip">Manage</button>
+                                <button class="btn-chip">View</button>
+                                <button class="btn-chip">Edit</button>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>03</td>
+                        <td>India FinCorp</td>
+                        <td>Mumbai</td>
+                        <td>12 Mar 2023</td>
+                        <td>14</td>
+                        <td>₹18,45,000</td>
+                        <td>1.25%</td>
+                        <td>10 Jan 2026</td>
+                        <td><span class="status-pill active">Active</span></td>
+                        <td>
+                            <div class="action-buttons">
+                                <button class="btn-chip">Manage</button>
+                                <button class="btn-chip">View</button>
+                                <button class="btn-chip">Edit</button>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>04</td>
+                        <td>India FinCorp</td>
+                        <td>Mumbai</td>
+                        <td>12 Mar 2023</td>
+                        <td>14</td>
+                        <td>₹18,45,000</td>
+                        <td>1.25%</td>
+                        <td>10 Jan 2026</td>
+                        <td><span class="status-pill active">Active</span></td>
+                        <td>
+                            <div class="action-buttons">
+                                <button class="btn-chip">Manage</button>
+                                <button class="btn-chip">View</button>
+                                <button class="btn-chip">Edit</button>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>05</td>
+                        <td>India FinCorp</td>
+                        <td>Mumbai</td>
+                        <td>12 Mar 2023</td>
+                        <td>14</td>
+                        <td>₹18,45,000</td>
+                        <td>1.25%</td>
+                        <td>10 Jan 2026</td>
+                        <td><span class="status-pill active">Active</span></td>
+                        <td>
+                            <div class="action-buttons">
+                                <button class="btn-chip">Manage</button>
+                                <button class="btn-chip">View</button>
+                                <button class="btn-chip">Edit</button>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>06</td>
+                        <td>India FinCorp</td>
+                        <td>Mumbai</td>
+                        <td>12 Mar 2023</td>
+                        <td>14</td>
+                        <td>₹18,45,000</td>
+                        <td>1.25%</td>
+                        <td>10 Jan 2026</td>
+                        <td><span class="status-pill active">Active</span></td>
+                        <td>
+                            <div class="action-buttons">
+                                <button class="btn-chip">Manage</button>
+                                <button class="btn-chip">View</button>
+                                <button class="btn-chip">Edit</button>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>07</td>
+                        <td>India FinCorp</td>
+                        <td>Mumbai</td>
+                        <td>12 Mar 2023</td>
+                        <td>14</td>
+                        <td>₹18,45,000</td>
+                        <td>1.25%</td>
+                        <td>10 Jan 2026</td>
+                        <td><span class="status-pill active">Active</span></td>
+                        <td>
+                            <div class="action-buttons">
+                                <button class="btn-chip">Manage</button>
+                                <button class="btn-chip">View</button>
+                                <button class="btn-chip">Edit</button>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>08</td>
+                        <td>India FinCorp</td>
+                        <td>Mumbai</td>
+                        <td>12 Mar 2023</td>
+                        <td>14</td>
+                        <td>₹18,45,000</td>
+                        <td>1.25%</td>
+                        <td>10 Jan 2026</td>
+                        <td><span class="status-pill active">Active</span></td>
+                        <td>
+                            <div class="action-buttons">
+                                <button class="btn-chip">Manage</button>
+                                <button class="btn-chip">View</button>
+                                <button class="btn-chip">Edit</button>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>09</td>
+                        <td>India FinCorp</td>
+                        <td>Mumbai</td>
+                        <td>12 Mar 2023</td>
+                        <td>14</td>
+                        <td>₹18,45,000</td>
+                        <td>1.25%</td>
+                        <td>10 Jan 2026</td>
+                        <td><span class="status-pill pending">Pending</span></td>
+                        <td>
+                            <div class="action-buttons">
+                                <button class="btn-chip">Manage</button>
+                                <button class="btn-chip">View</button>
+                                <button class="btn-chip">Edit</button>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>10</td>
+                        <td>India FinCorp</td>
+                        <td>Mumbai</td>
+                        <td>12 Mar 2023</td>
+                        <td>14</td>
+                        <td>₹18,45,000</td>
+                        <td>1.25%</td>
+                        <td>10 Jan 2026</td>
+                        <td><span class="status-pill suspended">Suspended</span></td>
+                        <td>
+                            <div class="action-buttons">
+                                <button class="btn-chip">Manage</button>
+                                <button class="btn-chip">View</button>
+                                <button class="btn-chip">Edit</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="table-footer">
+                <span>Show Results 10 of 123456</span>
+
+                <div class="pagination">
+                    <button>&lt;</button>
+                    <button class="active">1</button>
+                    <button>2</button>
+                    <button>3</button>
+                    <button>4</button>
+                    <button>5</button>
+                    <button>&gt;</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

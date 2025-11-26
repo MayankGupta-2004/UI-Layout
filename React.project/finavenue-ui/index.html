@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Finavenue – Login</title>
+
+    <!-- Google font similar to Figma -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- Main styles -->
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="login-body">
+    <!-- Top logo -->
+    <header class="login-header">
+        <div class="login-logo">
+            <div class="brand-circle">
+                <span class="brand-letter">F</span>
+            </div>
+            <span class="brand-name">Finavenue</span>
+        </div>
+    </header>
+
+    <!-- Centered login card (1000 x 600) -->
+    <main class="login-main">
+        <section class="login-card">
+            <!-- Left panel -->
+            <div class="login-left">
+                <h2 class="login-left-title">
+                    Unlocking value through<br />
+                    strategic investments in<br />
+                    India’s most promising<br />
+                    companies
+                </h2>
+
+                <div class="login-illustration-wrapper">
+                    <img src="assets/illustration.png" alt="Investment illustration" class="login-illustration" />
+                </div>
+
+                <!-- Small dots under illustration -->
+                <div class="login-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+
+            <!-- Right panel -->
+            <div class="login-right">
+                <h3 class="login-title">Welcome Back</h3>
+                <p class="login-subtitle">
+                    Sign in to access your admin dashboard.
+                </p>
+
+                <form id="loginForm" class="login-form">
+                    <label class="field-label" for="email">Email Address</label>
+                    <div class="field-wrapper">
+                        <input
+                            id="email"
+                            type="email"
+                            placeholder="Enter email address"
+                            required
+                        />
+                    </div>
+
+                    <label class="field-label" for="password">Password</label>
+                    <div class="field-wrapper field-with-icon">
+                        <input
+                            id="password"
+                            type="password"
+                            placeholder="Enter password"
+                            required
+                        />
+                        <span class="eye-icon">👁</span>
+                    </div>
+
+                    <div class="login-bottom-row">
+                        <label class="remember-label">
+                            <input type="checkbox" checked />
+                            <span>Remember me.</span>
+                        </label>
+
+                        <a href="#" class="reset-link">Reset Your Password?</a>
+                    </div>
+
+                    <button type="submit" class="login-button">
+                        Login →
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
